@@ -1,0 +1,10 @@
+/* Registration user switcher — aspetto neutro; il colore d'accento si imposta dal modulo (--drus-accent) */
+.drus-box[hidden]{display:none !important}
+.drus-box{margin:0 0 1rem;padding:1rem 1rem .25rem;border:1px solid #e3e3e3;border-left:3px solid var(--drus-accent,#8a8a8a);border-radius:4px;background:#fafafa}
+.drus-box.is-open{animation:drus-in .25s ease both}
+@keyframes drus-in{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.drus-box__title{margin:0 0 .25rem;font-weight:600;color:#222}
+.drus-box__help{margin:0 0 .75rem;font-size:.9em;color:#6b6b6b}
+.drus-box .drus-hide{display:none !important}
+.drus-type select:focus{border-color:var(--drus-accent,#8a8a8a)}
+@media (prefers-reduced-motion:reduce){.drus-box.is-open{animation:none}}
